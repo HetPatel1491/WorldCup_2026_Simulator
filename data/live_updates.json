@@ -1,0 +1,57 @@
+{
+  "Brazil": {
+    "atk_adj": -0.03,
+    "def_adj": -0.04,
+    "reason": "Devastating double blow: Star forward Rodrygo (ACL) and defender Eder Militao (thigh surgery) are officially ruled out."
+  },
+  "France": {
+    "atk_adj": -0.02,
+    "def_adj": 0.0,
+    "reason": "Hugo Ekitike ruled out for 9 months after Achilles rupture in Champions League; depth tested."
+  },
+  "Germany": {
+    "atk_adj": -0.03,
+    "def_adj": 0.0,
+    "reason": "Serge Gnabry confirmed to miss the tournament after a late-season injury incident."
+  },
+  "England": {
+    "atk_adj": -0.03,
+    "def_adj": -0.02,
+    "reason": "Jack Grealish (foot surgery) out of the World Cup; Southgate loses a key creative outlet."
+  },
+  "Netherlands": {
+    "atk_adj": -0.04,
+    "def_adj": 0.0,
+    "reason": "Xavi Simons joins the list of major stars set to miss the tournament."
+  },
+  "Mexico": {
+    "atk_adj": 0.04,
+    "def_adj": -0.04,
+    "reason": "Host momentum boost (+0.04) offset by the loss of first-choice GK Luis Angel Malagon (Achilles). Ochoa returns."
+  },
+  "USA": {
+    "atk_adj": 0.03,
+    "def_adj": -0.03,
+    "reason": "Home advantage hype (+0.05) tempered by injury to striker Patrick Agyemang (-0.02)."
+  },
+  "Canada": {
+    "atk_adj": 0.02,
+    "def_adj": 0.02,
+    "reason": "Maximum host momentum; squad fully fit and high morale ahead of home debut in Toronto/Vancouver."
+  },
+  "Japan": {
+    "atk_adj": -0.05,
+    "def_adj": 0.0,
+    "reason": "Major blow as Minamino ruptures ACL playing for Monaco."
+  },
+  "Saudi Arabia": {
+    "atk_adj": -0.02,
+    "def_adj": -0.02,
+    "reason": "Unexpected management shift: Hervé Renard out, Georgios Donis in just weeks before kick-off."
+  },
+  "Spain": {
+    "atk_adj": -0.04,
+    "def_adj": 0.0,
+    "reason": "Samu Aghehowa ruled out for several months; fitness questions remain for Lamine Yamal."
+  }
+}

@@ -1,0 +1,21 @@
+team,pts,atk,def,group
+Mexico,1630,1.1,1.0,A
+Japan,1620,1.05,1.0,A
+South Africa,1410,0.95,0.9,A
+Czech Republic,1550,1.0,1.0,A
+France,1877,0.95,1.0,B
+Senegal,1600,1.0,1.0,B
+Bosnia and Herzegovina,1480,0.95,0.95,B
+Canada,1610,1.05,1.0,B
+Argentina,1874,1.15,1.05,C
+Algeria,1520,1.0,0.95,C
+Germany,1705,1.05,0.9,C
+Jordan,1380,0.9,0.85,C
+Brazil,1840,1.1,0.85,D
+Morocco,1680,1.0,1.1,D
+Haiti,1350,0.9,0.8,D
+Scotland,1495,0.95,1.0,D
+USA,1655,1.1,1.0,I
+Paraguay,1470,0.95,1.0,I
+Australia,1530,1.0,1.05,I
+Turkey,1510,1.05,0.95,I
